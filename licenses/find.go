@@ -20,7 +20,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/forkcloser/go-xos"
+	"go.farcloser.world/xos"
 )
 
 var licenseRegexp = regexp.MustCompile(`^(?i)((UN)?LICEN[SC]E|COPYING|README|NOTICE).*$`)

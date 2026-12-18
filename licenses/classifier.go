@@ -18,7 +18,7 @@ import (
 	"bytes"
 	"fmt"
 
-	"github.com/forkcloser/go-xos"
+	"go.farcloser.world/xos"
 
 	"github.com/forkcloser/go-licenses/internal/third_party/licenseclassifier"
 	"github.com/forkcloser/go-licenses/internal/third_party/licenseclassifier/assets"

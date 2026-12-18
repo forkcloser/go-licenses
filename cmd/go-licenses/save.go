@@ -23,8 +23,7 @@ import (
 	"strings"
 
 	"github.com/otiai10/copy"
-
-	"github.com/forkcloser/go-xos"
+	"go.farcloser.world/xos"
 
 	"github.com/forkcloser/go-licenses/licenses"
 )
