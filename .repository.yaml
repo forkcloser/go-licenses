@@ -1,0 +1,11 @@
+description: "Fork of google/go-licenses: check the licences of a Go package's dependencies against a policy, and collect their texts and notices. It sends no network request, and ships as signed binaries."
+topics:
+  - cli
+  - compliance
+  - dependencies
+  - fork
+  - go
+  - golang
+  - license
+  - license-checker
+  - licenses
