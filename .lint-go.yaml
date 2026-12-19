@@ -86,7 +86,7 @@ golangci:
               # The files the command and the library open go through xos:
               # os, call for call, and on Windows a file that can be renamed
               # or removed while it is open.
-              - github.com/forkcloser/go-xos
+              - go.farcloser.world/xos
               # The vendored licence classifier's token diff and scoring.
               - github.com/sergi/go-diff/diffmatchpatch
     exclusions:
