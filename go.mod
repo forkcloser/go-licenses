@@ -8,7 +8,7 @@ require (
 	github.com/mycophonic/primordium v0.15.1
 	github.com/otiai10/copy v1.14.1
 	github.com/sergi/go-diff v1.4.5
-	go.farcloser.world/xos v1.0.0-rc.1.0.20261218041943-1ef59e0080c0
+	go.farcloser.world/xos v1.0.0-rc.2
 	golang.org/x/sync v0.25.0
 	golang.org/x/text v0.45.0
 	golang.org/x/tools v0.54.0
