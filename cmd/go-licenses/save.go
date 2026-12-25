@@ -81,7 +81,7 @@ func save(libs []*licenses.Library, savePath string, force bool) error {
 
 	// Check that the save path doesn't exist, otherwise it'd end up with a mix of
 	// existing files and the output of this command.
-	if _, err := xos.Stat(savePath); err == nil {
+	if _, err := os.Stat(savePath); err == nil {
 		//nolint:err113 // a refusal that names the path: it is printed, and nothing matches it
 		return fmt.Errorf("%s already exists", savePath)
 	} else if !os.IsNotExist(err) {
